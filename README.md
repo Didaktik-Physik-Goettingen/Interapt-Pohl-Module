@@ -208,7 +208,7 @@ Endpoints, schema and the login model: the portal's README and `design_notes.md`
 - **storage-prefix.ts:** `'pohl:'`, the prefix of every `localStorage` key holding this module's state; the modules share one origin and so one `localStorage`, and must not read each other's data
 - **shuffle-order.ts:** utility that randomises answer order for evaluation and test components
 - **nav-drawer.ts:** open / closed state of the sidebar drawer below 900 px; the header's menu button toggles it
-- **dev-mode.ts:** developer mode toggle; press `Shift+Alt+D` anywhere to enable/disable; state persists in `sessionStorage` across SPA navigation; when active, shows an amber badge and reveals gated back-navigation buttons on decision, simulation, learning, test, and target pages; SSR-safe
+- **dev-mode.ts:** developer mode toggle; press `Shift+Alt+D` anywhere to enable/disable; enabling asks for a pass-phrase, of which only the SHA-256 hash is stored (`DEV_PHRASE_SHA256`; change it as the comment there says, in both modules), setting `sessionStorage.devMode` by hand still works; state persists in `sessionStorage` across SPA navigation; when active, shows an amber badge and reveals gated back-navigation buttons on decision, simulation, learning, test, and target pages; SSR-safe
 
 
 ### Shared Components
