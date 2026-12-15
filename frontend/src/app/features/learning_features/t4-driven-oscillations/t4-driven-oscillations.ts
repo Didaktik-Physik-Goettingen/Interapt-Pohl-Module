@@ -37,7 +37,7 @@ export class T4DrivenOscillations implements OnInit, AfterViewInit, OnDestroy {
     @HostListener('click', ['$event'])
     onGlossaryLink(event: MouseEvent) {
         const routeLink = (event.target as HTMLElement)
-            ?.closest('a[data-route]') as HTMLAnchorElement | null;
+            ?.closest('[data-route]') as HTMLElement | null;
         if (routeLink) {
             event.preventDefault();
             const rawQuery = routeLink.getAttribute('data-query');

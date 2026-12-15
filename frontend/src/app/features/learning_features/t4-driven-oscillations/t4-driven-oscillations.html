@@ -326,9 +326,10 @@
                 <p class="img-caption"><em>Veranschaulichung der Phasenverschiebung: Der Antrieb eilt dem Schwungrad um die Phase Φ voraus.</em></p>
 
                 @if (navigationFlow === 'learning-first') {
-                    <p>Sie können nun ihr Wissen zu getriebenen Schwungungen noch einmal an einer 
-                    <a class="glossary-link" data-route="/simulation/sim-t-driven" data-query="flow=learning-first">interaktiven Simulation</a>
-                    anwenden oder direkt ihre Versuchsanleitung erhalten.</p>
+                    <div class="optional-offer">
+                        <p>Optional können Sie Ihr Wissen zu getriebenen Schwingungen an einer interaktiven Simulation anwenden.</p>
+                        <button class="btn btn-quiet" data-route="/simulation/sim-t-driven" data-query="flow=learning-first">Zur Simulation →</button>
+                    </div>
                 }
             }
 
